@@ -1,13 +1,13 @@
 # Dylan Theriot
 
-> Dylan Theriot is a senior product engineer in San Francisco, CA: Founding Engineer at Loot Labs Inc. (boxed.gg) since Apr 2024, previously a Software Engineer at Netflix. B.S. Honors Computer Science, Texas A&M University.
+> Dylan Theriot is a Founding Engineer at Loot Labs Inc. (boxed.gg) in San Francisco, CA, since Apr 2024; previously a Software Engineer at Netflix. B.S. Honors Computer Science, Texas A&M University.
 
 This file is generated from the same data as https://dylantheriot.com/, Dylan Theriot's personal site, so the two always agree. The resume PDF is the most detailed source.
 
 ## Highlights
 
-- Level: Senior product engineer
-- Focus: Full-stack, frontend-leaning
+- Level: Senior full-stack engineer
+- Focus: Product, frontend-leaning
 - Side projects: 13 hackathon awards · 50K+ users
 
 ## Experience
