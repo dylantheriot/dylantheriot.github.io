@@ -1,8 +1,8 @@
 # Dylan Theriot
 
-> Dylan Theriot is a Founding Engineer at Loot Labs Inc. (boxed.gg) in San Francisco, CA, since Apr 2024; previously a Software Engineer at Netflix. B.S. Honors Computer Science, Texas A&M University.
+> Dylan Theriot has been a Founding Engineer at Loot Labs Inc. (boxed.gg) in San Francisco, CA since Apr 2024, and was a Software Engineer at Netflix before that. B.S. Honors Computer Science, Texas A&M University.
 
-This file is generated from the same data as https://dylantheriot.com/, Dylan Theriot's personal site, so the two always agree. The resume PDF is the most detailed source.
+Text version of https://dylantheriot.com/. The resume PDF, linked below, has more detail.
 
 ## Highlights
 
@@ -12,8 +12,8 @@ This file is generated from the same data as https://dylantheriot.com/, Dylan Th
 
 ## Experience
 
-- **Founding Engineer, Loot Labs Inc. ([boxed.gg](https://boxed.gg)), Apr 2024 to present.** Architected the core frontend for an app supporting 500K+ users. Stack: Next.js, TypeScript, GraphQL, SST/AWS, Stripe.
-- **Software Engineer, Netflix ([netflix.com](https://netflix.com)), Aug 2022 to Apr 2024.** Modernized Backlot, an asset fulfillment platform, and led DeliveryUI (3M+ assets per year). Stack: React, TypeScript, GraphQL, Java.
+- **Founding Engineer, Loot Labs Inc. ([boxed.gg](https://boxed.gg)), Apr 2024 to present.** Designed the core frontend codebase for an app with 500K+ users. Stack: Next.js, TypeScript, GraphQL, SST/AWS, Stripe.
+- **Software Engineer, Netflix ([netflix.com](https://netflix.com)), Aug 2022 to Apr 2024.** Moved older parts of Backlot, Netflix's asset fulfillment platform, to TypeScript and GraphQL, and led DeliveryUI, its asset delivery tool (3M+ assets a year). Stack: React, TypeScript, GraphQL, Java.
 - Software Engineer Intern, Software.com ([software.com](https://www.software.com)), Aug to Dec 2021
 - Engineering Fellow, 8VC ([8vc.com](https://8vc.com)), Jun to Aug 2021
 - Software Engineer Intern, Twitch ([twitch.tv](https://twitch.tv)), May to Aug 2021
@@ -69,8 +69,8 @@ This file is generated from the same data as https://dylantheriot.com/, Dylan Th
 
 ## Links
 
-- [Homepage](https://dylantheriot.com/): experience, projects, education, and contact links
-- [Resume](https://dylantheriot.com/Theriot_Official_Resume.pdf): full work history and details (PDF)
+- [Homepage](https://dylantheriot.com/)
+- [Resume](https://dylantheriot.com/Theriot_Official_Resume.pdf): full work history (PDF)
 - [LinkedIn](https://www.linkedin.com/in/dylan-theriot/)
 - [GitHub](https://github.com/dylantheriot)
 - [Email](mailto:dylantheriot.business@gmail.com): dylantheriot.business@gmail.com
